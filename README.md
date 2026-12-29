@@ -24,7 +24,7 @@ ProyectoFinal/
     └── rutas.py
 ```
 
-## Compulación de la librería OpenMP
+## Compilación de la librería OpenMP
 Compila rutas_omp.cpp en la raíz del ProyectoFinal/ para genrar el binario.
 
 **macOS(rutas_omp.dylib)**
