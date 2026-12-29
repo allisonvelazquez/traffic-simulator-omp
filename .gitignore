@@ -1,0 +1,29 @@
+#cache de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+#librerías compartidas, binarios compilados
+*.dylib
+*.dll
+*.so
+*.so.*
+*.obj
+*.o
+*.a
+*.lib
+*.exe
+*.out
+
+#archivos del sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+#temporales o salidas locales de pruebas
+*.log
