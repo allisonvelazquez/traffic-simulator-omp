@@ -1,5 +1,5 @@
 # Simulador de Tráfico Urbano (Python, C++, OpenMP)
-Simulación concurrente de tráfico urbano sobre una cuadrícula de 12x12 cuadras (169 intersecciones, 16 con semáforos y 480 conexiones dirigidas) utilizando rutas calculadas con el algoritmo **A*** (heurística Manhattan) y visualización en 'Tkinter'. Concurrencia en Python para agentes y sincronización; y paralelismo milticore en C++12 + OpenMP usando 'ctypes.
+Simulación concurrente de tráfico urbano sobre una cuadrícula de 12x12 cuadras (169 intersecciones, 16 con semáforos y 480 conexiones dirigidas) utilizando rutas calculadas con el algoritmo **A*** (heurística Manhattan) y visualización en `Tkinter`. Concurrencia en Python para agentes y sincronización; y paralelismo milticore en C++12 + OpenMP usando `ctypes`.
 
 Proyecto final de  *Programación Paralela y Concurrente* (CUCEI, UDG).
 
