@@ -29,7 +29,7 @@ Compila rutas_omp.cpp en la raíz del ProyectoFinal/ para genrar el binario.
 
 + **macOS(rutas_omp.dylib)**: Requiere toolchain con soporte OpenMP (como g++ de Homebrew con libomp):
 ```text
-g++-16 -O3 -std=c++17 -fopenmp -shared -fPIC rutas_omp.cpp -o rutas_omp.dylib`
+g++-16 -O3 -std=c++17 -fopenmp -shared -fPIC rutas_omp.cpp -o rutas_omp.dylib
 ```
 + **Windows(rutas_omp.dll)**: Con MinGW-w64:
 ```text
