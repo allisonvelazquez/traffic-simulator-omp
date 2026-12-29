@@ -7,11 +7,11 @@ Proyecto final de  *Programación Paralela y Concurrente* (CUCEI, UDG).
 - **Mapa y visualización:** cuadrícula con 13 calles horizontales y 13 calles verticales (tanto de doble sentido como de un solo sentido), 
 - **Concurrencia y sincronización:** hilos daemon (threading.Thread) para vehículos, semáforos y reloj global, cerrojo (threading.Lock) por intersección con doble validación de semáforo para prevenir colisiones, threading.Condition. para cambios de luz.
 - **Paralelismo real en C++:** cálculo A* en rutas_omp.cpp con OpenMP; hecho de forma dinámica (schedule(dynamic)) para la diferente complejidad de las rutas.
-- **Soporte multiplataforma:** detección en 'ctypes' para cargar 'rutas_omp.dll' (Windows), 'rutas_omp.dylib' (MacOS) o 'rutas_omp.so' (Linux).
+- **Soporte multiplataforma:** detección en `ctypes` para cargar `rutas_omp.dll` (Windows), `rutas_omp.dylib` (MacOS) o `rutas_omp.so` (Linux).
 - **Metricas:** orden de llegada, tiempo total y de espera por vehículo; cruces, pico, espera acumulada y choques evitados por intersección; comparativa entre el cálculo de rutas hecho de manera secuencial vs. paralela.
 
 ## Estructura del proyecto
-'''text
+```text
 ProyectoFinal/
 ├── main.py
 ├── rutas_omp.cpp
