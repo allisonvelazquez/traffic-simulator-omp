@@ -22,6 +22,7 @@ ProyectoFinal/
     ├── interfaz.py
     ├── modelos.py
     └── rutas.py
+```
 
 ## Compulación de la librería OpenMP
 Compila rutas_omp.cpp en la raíz del ProyectoFinal/ para genrar el binario.
