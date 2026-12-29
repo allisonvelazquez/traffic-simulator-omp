@@ -6,7 +6,7 @@ Proyecto final de  *Programación Paralela y Concurrente* (CUCEI, UDG).
 ## Características del proyecto
 - **Mapa y visualización:** cuadrícula con 13 calles horizontales y 13 calles verticales (tanto de doble sentido como de un solo sentido), 
 - **Concurrencia y sincronización:** hilos daemon (threading.Thread) para vehículos, semáforos y reloj global, cerrojo (threading.Lock) por intersección con doble validación de semáforo para prevenir colisiones, threading.Condition. para cambios de luz.
-- **Paralelismo real en C++:** cálculo A* en rutas_omp.cpp con OpenMP; hecho de forma dinámica (schedule(dynamic)) para la diferente complejidad de las rutas.
+- **Paralelismo real en C++:** cálculo A* en `rutas_omp.cpp` con OpenMP; hecho de forma dinámica (schedule(dynamic)) para la diferente complejidad de las rutas.
 - **Soporte multiplataforma:** detección en `ctypes` para cargar `rutas_omp.dll` (Windows), `rutas_omp.dylib` (MacOS) o `rutas_omp.so` (Linux).
 - **Metricas:** orden de llegada, tiempo total y de espera por vehículo; cruces, pico, espera acumulada y choques evitados por intersección; comparativa entre el cálculo de rutas hecho de manera secuencial vs. paralela.
 
@@ -28,14 +28,22 @@ ProyectoFinal/
 Compila rutas_omp.cpp en la raíz del ProyectoFinal/ para genrar el binario.
 
 + **macOS(rutas_omp.dylib)**: Requiere toolchain con soporte OpenMP (como g++ de Homebrew con libomp):
-`g++-16 -O3 -std=c++17 -fopenmp -shared -fPIC rutas_omp.cpp -o rutas_omp.dylib`
+```text
+g++-16 -O3 -std=c++17 -fopenmp -shared -fPIC rutas_omp.cpp -o rutas_omp.dylib`
+```
 + **Windows(rutas_omp.dll)**: Con MinGW-w64:
-`g++ -O3 -std=c++17 -fopenmp -shared rutas_omp.cpp -o rutas_omp.dll`
+```text
+g++ -O3 -std=c++17 -fopenmp -shared rutas_omp.cpp -o rutas_omp.dll
+```
 + **Linux(rutas_omp.so)**: 
-`g++ -O3 -std=c++17 -fopenmp -shared -fPIC rutas_omp.cpp -o rutas_omp.so`
+```text
+g++ -O3 -std=c++17 -fopenmp -shared -fPIC rutas_omp.cpp -o rutas_omp.so
+```
 
 ## Ejecución
+```text
 python main.py
+```
 
 ## Autores
 * Carlos Brian Prado Hernández
